@@ -59,6 +59,21 @@
 <body>
 <div class = "projectspage">
 
+<div class="projectcontainer fade-in-section">
+    <h4 class="projectname">Inference-Time Intent Steering for Humanoid Behavior Foundation Models</h4>
+    <div class="projectpics" id="pp1">
+      <video controls width="80%" autoplay loop muted playsinline>
+        <source src="images/start2_portfolio.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+    </div>
+
+    <p class="projectdescription">
+      <strong><em>Work in progress!</em></strong><br>
+       Behavior foundation models give a humanoid a single controller in which every behavior is indexed by a latent "intent," and a new task is normally solved by choosing one fixed intent for it. On terrain the model never trained on, that fixed intent often fails, even when the right skill is already inside the model. Instead of retraining, we steer the frozen model at inference time by re-choosing its intent every half-second to best advance the task from the robot's current state. In the video, on steep waves with 0.65 m crests, the fixed zero-shot intent (left) falls while intent steering (right) crosses every crest; over 96 trials, success rises from 36% to 100%. The steering shown here uses the simulator to preview each candidate intent 1.5 s ahead. We treat that as an upper bound and are working on replacing it with a learned predictor that needs no simulator.
+    </p>
+  </div>
+
   <div class="projectcontainer fade-in-section">
     <h4 class="projectname">OVAL-Grasp: Open-Vocabulary Affordance Localization for Task-Oriented Grasping</h4>
     <div class="projectpics" id="pp1">
